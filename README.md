@@ -114,7 +114,11 @@ Requirements: Python 3 and asar 1.91. Technical notes are in [Build/README.md](B
 
 **This patch**
 
-- Idea, testing, and project direction: Silentfan86.
-- Implementation: Silentfan86 with Claude (Anthropic).
+- Implementation: Claude (Anthropic).
+
+## License
+
+The IPS patch and the sources in `Build/` are released under the [MIT License](LICENSE). The license covers only
+this patch. It does not cover Secret of Evermore or Casual Run, which this patch requires.
 
 Secret of Evermore is © Square Enix. This is an unofficial fan project and contains no game data; you need your own copy of the game.
